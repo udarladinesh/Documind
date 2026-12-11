@@ -1,5 +1,7 @@
 # DocuMind — AI-Powered Document Intelligence Platform
 
+deployed at: https://documind-krrhbjboy-udarladinesh-8432s-projects.vercel.app/
+
 DocuMind is a full-stack AI-powered PDF document intelligence platform built with **React + Vite + Tailwind CSS** on the frontend and **Python 3.12 + FastAPI + MongoDB Atlas + LangChain + ChromaDB + Google Gemini** on the backend. It enables users to upload PDFs, ask grounded questions with clickable page citations, generate cached hierarchical summaries, compare multiple documents side-by-side, and export reports or conversation histories.
 
 ---
